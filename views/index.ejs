@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>AI 회의록 자동 정리 도구</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI 회의록 자동 정리 도구</h1>
+
+        <form action="/summary" method="POST" enctype="multipart/form-data">
+            <label>회의 텍스트 파일 업로드</label>
+            <input type="file" name="meeting_file" accept=".txt" required>
+
+            <button type="submit">회의록 정리하기</button>
+        </form>
+    </div>
+</body>
+</html>
